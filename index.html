@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+
+<html lang="PL" >
+<head>
+    <meta charset="utf-8">
+    <title>Jednostki w CSS</title>
+
+<style>
+    table {width: 100%;border-collapse: collapse;margin-top: 15px;}
+    th, td {border: 1px solid #ddd;padding: 10px;text-align: left;}
+    th {background: lightskyblue;}
+    header {background: lightskyblue;color: white;text-align: center;padding: 5px;}
+    h2 {background: lavender;text-align: center;}
+	button {background-color: lavender;border: none;color: black;padding: 15px 30px;font-size: 15px;cursor: pointer}
+	p{font-size: 15px; text-align: center}
+	button:hover {background-color: #9e9ee2}
+
+	
+</style>
+</head>
+<body>
+
+    <header>
+        <h1>Jednostki w CSS</h1>
+    </header>
+
+    <h2>Rodzaje jednostek</h2>
+    <p>W CSS jednostki określają rozmiary elementów. Dzielimy je na <strong>absolutne</strong> i <strong>względne</strong>.</p>
+    <div style=text-align:center><a href="Wit2JEDNOSTKI.html"><strong><button type="button">Więcej o tym podziale.</button></strong></a></div>
+
+	<h2>Przykładowe jednostki</h2>
+    <table>
+        <tr>
+            <th>Jednostka</th>
+            <th>Typ</th>
+            <th>Opis</th>
+        </tr>
+        <tr>
+            <td><a href="">px</a></td>
+            <td>Absolutna</td>
+            <td>Piksele ekranu</td>
+        </tr>
+        <tr>
+            <td>em</td>
+            <td>Względna</td>
+            <td>Względem rozmiaru czcionki elementu rodzica</td>
+        </tr>
+        <tr>
+            <td>rem</td>
+            <td>Względna</td>
+            <td>Względem rozmiaru czcionki elementu <code>html</code></td>
+        </tr>
+        <tr>
+            <td>%</td>
+            <td>Względna</td>
+            <td>Procent względem elementu rodzica</td>
+        </tr>
+        <tr>
+            <td>vw / vh</td>
+            <td>Względna</td>
+            <td>Procent szerokości/wysokości okna przeglądarki</td>
+        </tr>
+    </table>
+
+
+    <h2>Przykład użycia</h2>
+    
+	<p style=font-size: 20px>
+&lt;style&gt;<br>
+	h1 {font-size: 60px;}<br>
+
+    p {font-size: 25px;line-height: 50px;}<br>
+&lt;&#47;style&gt;
+   </p>
+
+</body>
+</html>
